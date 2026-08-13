@@ -1,0 +1,12 @@
+{
+  "utilisateurs": [
+    {"cle": "alice", "nom": "Alice Rakoto", "departement": "finance", "statut": "actif"},
+    {"cle": "bob", "nom": "Bob Ranaivo", "departement": "commercial", "statut": "actif"},
+    {"cle": "carla", "nom": "Carla Andriam", "departement": "informatique", "statut": "actif"}
+  ],
+  "equipements": [
+    {"identifiant": "poste-1024", "proprietaire": "Alice Rakoto", "etat": "opérationnel"},
+    {"identifiant": "poste-2048", "proprietaire": "Bob Ranaivo", "etat": "ralenti"},
+    {"identifiant": "imprimante-3e-etage", "proprietaire": "Service support", "etat": "incident"}
+  ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+.streamlit/
+.venv/
+venv/
+env/
+*.pyc
+logs/*.jsonl
+data/resultats_evaluation.json
